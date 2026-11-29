@@ -1,7 +1,7 @@
 # Intent-led resource curation | Customer Segments prototype
 
 **Date:** 26 November 2026
-**Status:** Draft-page feasibility demonstrated 27 November; not approved for production.
+**Status:** Feasibility exploration closed 30 November; draft-page feasibility demonstrated 27 November; not approved for production.
 **Scope:** Existing page in draft, prototype resource and intent-selector lists, existing library comparator. No production publication claimed.
 
 ## Design challenge
@@ -153,3 +153,46 @@ Next contained increment: complete a small intent-to-resource test matrix, inclu
 
 ### 27 November project coordination
 The working update reported the dynamic-list proof of concept, findability exploration, refreshed project documentation, sprint-task updates and consolidation of outstanding activities and feedback for closure. These are reported coordination activities, not independent confirmation of Jira or production status. Keep the prototype as an optional enhancement opportunity, separate from closure-critical PVT, legacy retirement, analytics T1, feedback remediation and BAU acceptance. No production publication or cross-platform synchronisation is asserted.
+
+
+## Feasibility closure and non-technical handover | 30 November 2026
+
+**Disposition:** Feasibility exploration complete; native dynamic filtering demonstrated in an editor session. Optional future enhancement, not a SharePoint Refresh closure dependency. Production adoption is not approved.
+
+### Executive summary
+
+The experiment demonstrated that employee resource discovery does not have to mirror the underlying storage structure. A SharePoint reference catalogue can connect employee intent to relevant resources while leaving original files, folders, filenames and authoritative sources unchanged. Customer Segments and Modes was the test context. The demonstrated interaction required no custom application or SPFx. Potential reductions in employee effort and page maintenance remain hypotheses, not measured benefits.
+
+### How to implement (non-technical)
+
+1. Create a SharePoint resource catalogue list in an authorised site. Add one reference per resource, including a friendly title, short purpose, authoritative link and employee need tags. Do not copy the source document.
+2. Create a separate intent selector list with one row per employee need, such as understanding customers, planning a service, improving interactions or finding evidence. Match the selector values exactly to the catalogue choices.
+3. Create an employee-facing catalogue view containing only approved references. Add both lists to an authorised draft page using two native List web parts.
+4. Edit the catalogue web part, enable dynamic filtering, choose its Employee Need field as the filter, select the intent-selector list as the source and choose the matching source field. Select an intent and verify the displayed results.
+5. Optionally format the catalogue as resource cards and the selector as recognisable choices. Formatting is separate from filtering. The final JSON has not been recovered; inherited list headings could not be independently edited in the available UI. User-facing list renaming remains an option to test, not a confirmed fix.
+6. Before publication, verify every intent, multi-intent membership, reset/default behaviour, links, permissions, accessibility and ownership. Seek approval through existing publishing governance. A filtered view is not a security boundary.
+
+### Metadata handover
+
+The detailed list configuration above remains the proposed implementation specification. Minimum catalogue fields for adoption: employee-friendly title, description (maximum 255 characters), verified authoritative URL, employee need, existing approved resource type, accountable content owner and publication status. Topic, source and next review date are recommended; display order is optional. The selector needs an employee-facing title and an exact matching employee need value; order and supporting description are optional. Multi-value intent tagging is proposed but full matching behaviour is not validated. Reuse existing resource type taxonomy; avoid duplicating authoritative content. Maintain the reference once and validate consuming views when it changes.
+
+### Evidence and limits
+
+| Demonstrated | Not established |
+|---|---|
+| Native lists embedded on an existing draft page | Standard employee access and production publishing |
+| Native list-to-list dynamic filtering changed displayed resources | Complete intent matrix, multi-intent matching and reset behaviour |
+| Correcting mismatched choice values resolved an observed filtering issue | Robustness across all resources and configurations |
+| Gallery/card and selector formatting explored | Final styling, keyboard, screen reader and mobile usability |
+| No custom application needed for the demonstrated interaction | Scale, maintenance savings or employee findability improvement |
+| Existing library structure did not need to change for the prototype | Comparative advantage over a library view, all destination links and CoMpanion retrieval |
+
+Evidence remains the 26–27 November working-session observations documented above, not independent tenant inspection. New-page creation was unavailable, so an existing draft page was used. F01 and F02 remain partial passes; F03–F12 remain unsigned. No production release, employee testing, Jira reconciliation or external synchronisation is claimed.
+
+### Recommendation and future acceptance gate
+
+Retain this experiment and its implementation guidance as a closure artefact. Do not expand development as part of closure. If the enhancement is approved later, first complete the small intent-to-resource matrix and employee access checks, then compare employee task success and editor maintenance effort against the existing library approach using the evaluation plan above. Proceed only if the benefit justifies maintaining a separate reference catalogue. Keep original content and its permissions under existing governance.
+
+**Retrospective takeaway:** Metadata can connect employee needs to resources without reorganising the underlying content. This is a demonstrated design possibility, not a measured business outcome.
+
+This is a safe summary staged in GitHub for review and approved transfer to Bitbucket. No controlled source content or internal resource URLs are added.
