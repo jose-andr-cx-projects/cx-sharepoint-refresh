@@ -27,3 +27,17 @@ Use the [effort review](../docs/deployment/effort_by_deliverable_working_review_
 ## 27 November — resource curation feasibility and closure coordination
 
 Native dynamic intent filtering demonstrated on an existing draft page; resource gallery and intent selector styling explored. See [dated prototype evidence](../docs/prototypes/2026-11-26-intent-led-resource-curation-poc.md). This is an optional enhancement, not a production approval or closure dependency. Next prototype step: validate multiple-intent membership, reset, links, employee permissions and library comparator; confirm inherited list-heading workaround. The weekly working update reported sprint-task updates and consolidation of outstanding activities and feedback for closure; reconcile these against live Jira rather than assuming status. Closure-critical next action and acceptance gates above remain unchanged; clean T1 evidence is still to be verified.
+
+## 4 December — post-go-live sprint closeout working direction
+
+This is a de-identified working synthesis for staging, not formal operational acceptance or an approved change to organisational governance.
+
+- **Maintain:** enable designated page owners to make minor corrections through existing publishing workflows; retain a central governance coordinator for cross-page coherence.
+- **Evolve:** propose twice-yearly evidence-led experience reviews, with a rotating cross-functional team and capacity agreed through branch planning. Distinguish the experience review from the platform's normal content review dates.
+- **Owner guardrails:** check employee relevance, language consistency, unnecessary complexity, duplication, opportunities to remove content and the correct destination before changing pages.
+- **Reuse:** package a time-boxed employee-first redesign guide and existing experience principles/page templates; validate the approach with a receiving team before expanding the toolkit. Use retrospective evidence to calibrate effort.
+- **Closure:** consolidate feedback, disposition deferred improvements, confirm operational ownership and acceptance, and retain monitoring of usage and AI-assisted discovery in the ongoing improvement recommendations. Treat early analytics cautiously because launch and testing activity can skew results.
+- **Scope boundary:** broader hub design is separate from refresh closure; dynamic intent-led resource curation remains a feasibility input, not an approved deployment.
+- **Next:** prepare a governance one-pager for project-team validation, then seek leadership endorsement of ownership, cadence and resourcing; complete retrospective and reconcile remaining acceptance gates with authorised records.
+
+Named candidates, raw transcript, detailed feedback and internal meeting notes are intentionally excluded from this public staging repository; retain those in approved organisational systems. No Jira, Confluence or Bitbucket synchronisation or approval is implied.
