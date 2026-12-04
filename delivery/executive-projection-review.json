@@ -1,0 +1,30 @@
+{
+  "review_date": "2026-12-04",
+  "files": {
+    "delivery/next-steps.md": {
+      "blob_sha": "913fa6e7a71cbf54c61f3c1d0495c767b94e75ab",
+      "outcome": "reviewed",
+      "rationale": "Reviewed 4 December closure direction"
+    },
+    "docs/project_overview.md": {
+      "blob_sha": "fc5cce6a15f7f28a66df3123494e0bef9536d8e9",
+      "outcome": "updated",
+      "rationale": "Updated closure direction and feedback count"
+    },
+    "docs/discovery_executive.md": {
+      "blob_sha": "39472834d4ea823d2fd5091ff24cd69a427623d4",
+      "outcome": "updated",
+      "rationale": "Updated post-launch feedback evidence; original triage count preserved"
+    },
+    "docs/experience_design_executive.md": {
+      "blob_sha": "e73f118a2e203cfcd4c97ccbfe070cb8fb4d0d12",
+      "outcome": "updated",
+      "rationale": "Updated proposed maintenance and uplift governance"
+    },
+    "docs/scoping_playback.md": {
+      "blob_sha": "634c3032198b271cc5abe087a14403750f197766",
+      "outcome": "updated",
+      "rationale": "Updated engagement and feedback evidence"
+    }
+  }
+}
