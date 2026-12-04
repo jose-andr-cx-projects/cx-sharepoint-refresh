@@ -3,7 +3,7 @@
 Status: Post-go-live stabilisation and closure; acceptance pending  
 Sponsor: Tanya Wolkenberg | Project Lead: Dennis Sartorello | Project Manager: José Andrade  
 UX Lead: Mindy Nam | Implementation Lead: Brooke Crawford  
-Last updated: 27 November 2026
+Last updated: 4 December 2026
 
 ## Purpose and progress
 
@@ -13,7 +13,7 @@ Make CX information, tools and support easier for employees to find, trust and u
 |---|---|
 | CX pages | Seven reported live on 18 November; employee access and link PVT outstanding |
 | Resources | 26 files reported uploaded; full permissions, metadata and retrieval checks outstanding |
-| Engagement | 12 employee interviews; two BLT presentations; six post-launch feedback submissions generating seven proposed actions |
+| Engagement | 12 employee interviews; two BLT presentations; seven post-launch feedback submissions reported; original six generated seven proposed actions; latest response pending triage |
 | Measurement | T0: 310 views and 45 summed page-level unique viewers, 12–18 November; mixed launch window, not distinct people or benefits evidence. Clean T1 pending. |
 | Closure | Target 16 December, subject to acceptance |
 
@@ -44,6 +44,10 @@ Working objectives; confirm exact sprint dates and tickets in Jira.
 - Complete T1 and feedback evaluation, retrospective, executive summary, recommendations and artefact register.
 - Agree BAU ownership, publishing review cadence, legacy retirement and residual backlog disposition.
 - Reconcile Jira and record lead/sponsor acceptance.
+
+## 4 December closure direction
+
+Propose ongoing page-owner maintenance and twice-yearly experience uplifts, subject to leadership endorsement and capacity. Prepare a reusable employee-first redesign guide and toolkit, calibrate effort through the retrospective, and consolidate feedback, analytics and AI-assisted discovery recommendations. Operational acceptance remains pending.
 
 ## Key decisions and risks
 
