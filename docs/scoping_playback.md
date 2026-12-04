@@ -1,13 +1,13 @@
 # Stakeholder Playbacks
 
 Status: Working engagement summary; delivery evidence and planned activities distinguished  
-Last updated: 27 November 2026
+Last updated: 4 December 2026
 
 ## Executive summary
 
 Stakeholder engagement has been embedded throughout the CX SharePoint Refresh, from understanding employee needs and aligning leadership on the problem, through collaborative design, Digital alignment, implementation and post-launch feedback. The approach has been to share evidence and tangible outputs at meaningful decision points rather than rely on a single end-of-project presentation.
 
-The recorded engagement includes 12 CX employee interviews, two BLT presentations and an initial Director's weekly awareness message, supplemented by internal design working sessions and CoMWeb alignment. Following reported go-live on 18 November, an employee feedback survey provided six responses and seven proposed improvement actions. Together these activities informed the needs-led experience and established a mechanism for continued improvement; they do not demonstrate organisation-wide adoption or formal acceptance.
+The recorded engagement includes 12 CX employee interviews, two BLT presentations and an initial Director's weekly awareness message, supplemented by internal design working sessions and CoMWeb alignment. Following reported go-live on 18 November, an employee feedback survey initially provided six responses and seven proposed improvement actions; seven responses were subsequently reported, with the additional response pending reconciliation. Together these activities informed the needs-led experience and established a mechanism for continued improvement; they do not demonstrate organisation-wide adoption or formal acceptance.
 
 ## Engagement points delivered
 
@@ -26,6 +26,10 @@ The recorded engagement includes 12 CX employee interviews, two BLT presentation
 - Leadership and Digital discussions reinforced simplification, authoritative sources and multiple ways into CX information.
 - Design working sessions supported iterative refinement of the employee-facing structure and practical platform testing.
 - Post-launch feedback provides a route to prioritise corrections and improvement opportunities rather than treating publication as the end of engagement.
+
+## Post-go-live sprint playback — 4 December
+
+The working direction separates routine maintenance from twice-yearly experience uplifts, with ownership and capacity subject to leadership endorsement. The team will validate closure priorities, review employee feedback, capture retrospective lessons and package reusable redesign guidance and tools. These are working recommendations, not formal acceptance.
 
 ## Remaining engagement and closure
 
