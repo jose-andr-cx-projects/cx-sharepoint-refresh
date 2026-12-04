@@ -11,3 +11,9 @@
 | User-provided meeting evidence | Teams transcript or approved notes; establish what was discussed, not automatically approved |
 
 CX Project Companion reads the README then exact current file; proposes minimal changes with evidence and approvals; no direct commit/branch tool is currently proven in Rovo, so provide copy-ready patch and verify after manual application. Never claim Confluence/Jira sync without proof. No ongoing mirror to personal GitHub; future Strategic OS intake is a separate, approved abstraction.
+
+## Permanent executive projection alignment control
+
+Every project update must assess all four published executive projections before completion. Update materially affected content and its Last updated field; leave unaffected documents and dates intact. Record an explicit reviewed/no-impact rationale for unaffected projections. Never equate a successful pipeline run with current content.
+
+The four projections are defined by the publisher target map. Record the assessment in `delivery/executive-projection-review.json`, including a digest of the current delivery brief and each projection. The publisher checks these digests before validation or publication; any subsequent change requires a new review. A digest confirms review of a specific snapshot, not semantic accuracy. The reviewer remains responsible for assessing other project changes and recording the outcome even when the delivery brief is unchanged.
