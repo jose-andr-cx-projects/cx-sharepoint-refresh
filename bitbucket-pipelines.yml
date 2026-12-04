@@ -7,11 +7,13 @@ pipelines:
       - step:
           name: Validate existing Confluence pages (read-only)
           script:
+            - python3 -m py_compile scripts/publish_confluence.py
             - python3 -m pip install --disable-pip-version-check 'Markdown==3.7'
             - PUBLISH_MODE=validate python3 scripts/publish_confluence.py
     publish-to-existing-confluence-pages:
       - step:
           name: Update four existing Confluence pages (writes content)
           script:
+            - python3 -m py_compile scripts/publish_confluence.py
             - python3 -m pip install --disable-pip-version-check 'Markdown==3.7'
             - CONFLUENCE_TARGETS_APPROVED=true PUBLISH_MODE=publish python3 scripts/publish_confluence.py
