@@ -1,7 +1,7 @@
 # Experience and Content Design
 
 Status: Refreshed experience reported live; functional acceptance pending  
-Last updated: 27 November 2026
+Last updated: 4 December 2026
 
 ## Executive summary
 
@@ -36,6 +36,10 @@ Seven page exports were inspected after the reported 18 November go-live:
 Native intent-based resource filtering was demonstrated on a draft SharePoint page on 26–27 November. This is an optional enhancement to improve resource discovery independently of storage location. Multi-intent matching, employee access, usability and comparison with the library approach remain to be validated. It is not a production approval or closure dependency.
 
 Complete functional PVT, CoMpanion source and retrieval checks, feedback triage, legacy retirement and BAU ownership during closure. The broader Customers and Communities Hub remains distinct from the seven-page CX release.
+
+## Proposed ongoing experience governance
+
+Separate routine page maintenance through existing publishing workflows from twice-yearly evidence-led experience uplifts. Page owners should check employee relevance, consistency, duplication and complexity before changes. Leadership endorsement, named accountability and resourcing remain open. The reusable redesign guide and toolkit are proposed handover outputs.
 
 ## Detailed records
 
