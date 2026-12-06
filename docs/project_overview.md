@@ -3,7 +3,7 @@
 Status: Post-go-live stabilisation and closure; acceptance pending  
 Sponsor: Tanya Wolkenberg | Project Lead: Dennis Sartorello | Project Manager: José Andrade  
 UX Lead: Mindy Nam | Implementation Lead: Brooke Crawford  
-Last updated: 4 December 2026
+Last updated: 7 December 2026
 
 ## Purpose and progress
 
@@ -17,17 +17,16 @@ Make CX information, tools and support easier for employees to find, trust and u
 | Measurement | T0: 310 views and 45 summed page-level unique viewers, 12–18 November; mixed launch window, not distinct people or benefits evidence. Clean T1 pending. |
 | Closure | Target 16 December, subject to acceptance |
 
-## Current sprint objectives — 26 November–2 December
+## Current sprint objectives
 
-Working objectives; confirm exact sprint dates and tickets in Jira.
+Final sprint working objectives; confirm dates and tickets in Jira.
 
-| Objective | Expected outcome / progress |
+| Objective | Expected outcome |
 |---|---|
-| Dynamic resource curation | Intent filtering demonstrated on draft page; validate multi-intent matching, reset and access. Optional enhancement. |
-| Employee findability | Test representative tasks and compare library and catalogue approaches. |
-| Feedback and outstanding work | Triage seven proposed actions; confirm owners and Jira disposition. |
-| Delivery efficiency | Calibrate effort across eight deliverable groups; capture retrospective lessons. |
-| Closure preparation | Consolidate residual work, documentation and handover outputs. |
+| Front-door toolkit | Complete templates and guide; assess readiness for communications-team trial. |
+| Governance | Consolidate ownership and review cycles for team and leadership validation. |
+| Feedback | Finalise actions and residual priorities; verify disposition in Jira. |
+| Closure | Retrospective and BLT playback; reconcile acceptance gates. |
 
 ## Post-implementation plan — 19 November–16 December
 
@@ -67,3 +66,7 @@ Detailed source paths:
 - `docs/prototypes/2026-11-26-intent-led-resource-curation-poc.md`
 
 Formal production acceptance and Jira status are not established by this summary.
+
+## 7 December final sprint coordination
+
+Working session proposed for 10 December: review front-door templates and guidance for a communications-team trial, confirm governance and ownership, and finalise feedback actions and residual priorities. Final session and retrospective planned for 11 December; BLT closure playback targeted for 14 December, within the existing 16 December closure window. Acceptance remains pending. Broader hub design is outside this closure scope.
