@@ -1,7 +1,7 @@
 # Stakeholder Playbacks
 
 Status: Working engagement summary; delivery evidence and planned activities distinguished  
-Last updated: 4 December 2026
+Last updated: 7 December 2026
 
 ## Executive summary
 
@@ -163,3 +163,7 @@ Primary evidence: `CX Sharepoint Refresh (BLT)(2).pdf`, pages 2-25.
 - **CFT-2985 — Confirm the role of CX SharePoint:** the content-home model is a working proposal, not automatically a signed-off outcome.
 
 Add the published Confluence URL to each relevant Jira ticket when available. Project documentation publication does not synchronise Jira.
+
+## Final closure playback planning, 7 December
+
+The team reported reviewing seven feedback items on 4 December and identifying next actions; completion is not established. Consolidate residual actions and priorities at the proposed 10 December working session, capture retrospective lessons on 11 December, and target BLT playback on 14 December to confirm governance, ownership and next priorities. Leadership endorsement remains pending.
