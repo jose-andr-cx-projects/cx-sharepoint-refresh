@@ -1,6 +1,6 @@
 # Project next-step brief
 
-**As at:** 27 November 2026  
+**As at:** 7 December 2026  
 **Phase:** Reported go-live → stabilisation and project closure planning.
 
 Seven refreshed CX pages were reported live 18 November at 10:30am AEDT. A 26-document batch was reported uploaded. Production PVT, CoMpanion deployment and final owner acceptance remain unverified.
@@ -41,3 +41,7 @@ This is a de-identified working synthesis for staging, not formal operational ac
 - **Next:** prepare a governance one-pager for project-team validation, then seek leadership endorsement of ownership, cadence and resourcing; complete retrospective and reconcile remaining acceptance gates with authorised records.
 
 Named candidates, raw transcript, detailed feedback and internal meeting notes are intentionally excluded from this public staging repository; retain those in approved organisational systems. No Jira, Confluence or Bitbucket synchronisation or approval is implied.
+
+## 7 December: final sprint coordination
+
+Source: 7 December Teams working-session transcript, operational summary only. Seven feedback items were reviewed on 4 December and next actions identified; completion and the additional survey response reconciliation are not established. Final working session proposed for 10 December, followed by an extended final session and retrospective on 11 December. Prepare the existing governance guide for review; complete the front-door templates and guide, assess readiness for a communications-team trial, confirm ownership and review cycles, and consolidate residual feedback actions and priorities. Broader hub design is excluded from current closure and may be considered next quarter. Target BLT closure playback on 14 December within the existing closure window ending 16 December. Acceptance gates remain open unless verified in organisational records. Calendar and Jira changes remain unverified.
