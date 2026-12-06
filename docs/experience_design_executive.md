@@ -1,7 +1,7 @@
 # Experience and Content Design
 
 Status: Refreshed experience reported live; functional acceptance pending  
-Last updated: 4 December 2026
+Last updated: 7 December 2026
 
 ## Executive summary
 
@@ -51,3 +51,7 @@ The controlled Bitbucket repository retains the full design rationale, principle
 - `docs/prototypes/2026-11-26-intent-led-resource-curation-poc.md` — resource curation experiment and test evidence.
 
 Static exports and reported publication do not establish functional acceptance, accessibility or employee adoption.
+
+## Final sprint handover readiness
+
+On 7 December the team planned to complete and review the reusable CX front-door templates and guide for a communications-team trial, and consolidate governance, ownership and review cycles for validation. Broader hub design is excluded from the current closure scope and may be reconsidered next quarter. Trial readiness and governance endorsement are not yet established.
