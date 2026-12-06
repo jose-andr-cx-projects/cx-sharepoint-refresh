@@ -1,30 +1,30 @@
 {
-  "review_date": "2026-12-04",
+  "review_date": "2026-12-07",
   "files": {
     "delivery/next-steps.md": {
-      "blob_sha": "913fa6e7a71cbf54c61f3c1d0495c767b94e75ab",
-      "outcome": "reviewed",
-      "rationale": "Reviewed 4 December closure direction"
+      "blob_sha": "08788d00a025b97d2e94765c9a375405905e2a1c",
+      "outcome": "updated",
+      "rationale": "Final sprint coordination and closure milestones"
     },
     "docs/project_overview.md": {
-      "blob_sha": "fc5cce6a15f7f28a66df3123494e0bef9536d8e9",
+      "blob_sha": "e576fabfc8f7a18bc77bf06cc11697a8b695fd3e",
       "outcome": "updated",
-      "rationale": "Updated closure direction and feedback count"
+      "rationale": "Final sprint and BLT playback"
     },
     "docs/discovery_executive.md": {
       "blob_sha": "39472834d4ea823d2fd5091ff24cd69a427623d4",
-      "outcome": "updated",
-      "rationale": "Updated post-launch feedback evidence; original triage count preserved"
+      "outcome": "no-impact",
+      "rationale": "No new discovery findings or verified survey counts; existing evidence and limitations remain accurate"
     },
     "docs/experience_design_executive.md": {
-      "blob_sha": "e73f118a2e203cfcd4c97ccbfe070cb8fb4d0d12",
+      "blob_sha": "c4c798411316705b395714b2ab8472c7676ceb91",
       "outcome": "updated",
-      "rationale": "Updated proposed maintenance and uplift governance"
+      "rationale": "Front-door trial readiness and hub scope"
     },
     "docs/scoping_playback.md": {
-      "blob_sha": "634c3032198b271cc5abe087a14403750f197766",
+      "blob_sha": "49415664294eef446de76cbbdde1c173026dccc4",
       "outcome": "updated",
-      "rationale": "Updated engagement and feedback evidence"
+      "rationale": "Feedback review and planned closure engagement"
     }
   }
 }
