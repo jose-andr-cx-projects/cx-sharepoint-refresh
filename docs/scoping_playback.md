@@ -1,7 +1,7 @@
 # Stakeholder Playbacks
 
 Status: Working engagement summary; delivery evidence and planned activities distinguished  
-Last updated: 7 December 2026
+Last updated: 10 December 2026
 
 ## Executive summary
 
@@ -167,3 +167,7 @@ Add the published Confluence URL to each relevant Jira ticket when available. Pr
 ## Final closure playback planning, 7 December
 
 The team reported reviewing seven feedback items on 4 December and identifying next actions; completion is not established. Consolidate residual actions and priorities at the proposed 10 December working session, capture retrospective lessons on 11 December, and target BLT playback on 14 December to confirm governance, ownership and next priorities. Leadership endorsement remains pending.
+
+## 10 December closure preparation
+
+Three of seven feedback actions completed and four remaining, reported by project manager; item-level evidence to reconcile. Governance handover and closure report prepared for validation, including proposed Q3 EX review (cadence not endorsed), CoMpanion guidance and residual backlog disposition. Retrospective and BLT acceptance remain planned, not completed.
