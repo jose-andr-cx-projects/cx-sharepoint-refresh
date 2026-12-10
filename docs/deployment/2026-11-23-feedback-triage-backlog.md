@@ -59,3 +59,7 @@
 - `docs/deployment/project_closure_plan_2026-11-19.md` — four-week verification, retrospective, recommendations and handover plan.
 
 **Source-control note:** This file is a public GitHub staging observation only, not proof of Bitbucket or Confluence sync. Confirm latest approved organisational source before publication or task-state updates.
+
+## 10 December status update
+
+Project manager reports three of seven feedback actions completed and four remaining. Exact CXFB IDs and acceptance evidence not supplied; historical item-level states above are not updated by inference. Reconcile with Jira and the latest Forms response before acceptance. Separate handover wish list from feedback actions and deduplicate any overlap.
