@@ -3,7 +3,7 @@
 Status: Post-go-live stabilisation and closure; acceptance pending  
 Sponsor: Tanya Wolkenberg | Project Lead: Dennis Sartorello | Project Manager: José Andrade  
 UX Lead: Mindy Nam | Implementation Lead: Brooke Crawford  
-Last updated: 7 December 2026
+Last updated: 10 December 2026
 
 ## Purpose and progress
 
@@ -13,7 +13,7 @@ Make CX information, tools and support easier for employees to find, trust and u
 |---|---|
 | CX pages | Seven reported live on 18 November; employee access and link PVT outstanding |
 | Resources | 26 files reported uploaded; full permissions, metadata and retrieval checks outstanding |
-| Engagement | 12 employee interviews; two BLT presentations; seven post-launch feedback submissions reported; original six generated seven proposed actions; latest response pending triage |
+| Engagement | 12 employee interviews; two BLT presentations; seven post-launch feedback submissions reported; original six generated seven proposed actions; three of seven actions completed and four remain (reported 10 December); exact IDs and latest response reconciliation pending |
 | Measurement | T0: 310 views and 45 summed page-level unique viewers, 12–18 November; mixed launch window, not distinct people or benefits evidence. Clean T1 pending. |
 | Closure | Target 16 December, subject to acceptance |
 
@@ -46,7 +46,7 @@ Final sprint working objectives; confirm dates and tickets in Jira.
 
 ## 4 December closure direction
 
-Propose ongoing page-owner maintenance and twice-yearly experience uplifts, subject to leadership endorsement and capacity. Prepare a reusable employee-first redesign guide and toolkit, calibrate effort through the retrospective, and consolidate feedback, analytics and AI-assisted discovery recommendations. Operational acceptance remains pending.
+Propose ongoing page-owner maintenance and a planned EX improvement cycle (Q3 proposed; earlier twice-yearly cadence requires reconciliation), subject to leadership endorsement and capacity. Prepare a reusable employee-first redesign guide and toolkit, calibrate effort through the retrospective, and consolidate feedback, analytics and AI-assisted discovery recommendations. Operational acceptance remains pending.
 
 ## Key decisions and risks
 
@@ -70,3 +70,7 @@ Formal production acceptance and Jira status are not established by this summary
 ## 7 December final sprint coordination
 
 Working session proposed for 10 December: review front-door templates and guidance for a communications-team trial, confirm governance and ownership, and finalise feedback actions and residual priorities. Final session and retrospective planned for 11 December; BLT closure playback targeted for 14 December, within the existing 16 December closure window. Acceptance remains pending. Broader hub design is outside this closure scope.
+
+## 10 December handover
+
+Governance guidance and draft closure report prepared. Separate BAU and EX backlog; CoMpanion guidance maintained independently of metadata, using existing governance. Confirm page owners, cadence, acceptance exceptions and residual priorities. See `docs/deployment/governance_handover_2026-12-10.md` and `docs/deployment/project_closure_report_2026-12-10.md`.
