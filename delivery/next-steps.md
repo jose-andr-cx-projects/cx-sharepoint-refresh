@@ -1,11 +1,11 @@
 # Project next-step brief
 
-**As at:** 7 December 2026  
+**As at:** 10 December 2026  
 **Phase:** Reported go-live → stabilisation and project closure planning.
 
 Seven refreshed CX pages were reported live 18 November at 10:30am AEDT. A 26-document batch was reported uploaded. Production PVT, CoMpanion deployment and final owner acceptance remain unverified.
 
-**Current contained next action:** Complete an authorised-employee PVT of seven published pages and document any broken links, access/permission, content and navigation defects. Capture pass/fail outcomes and log remediation in the live Jira sprint. Do not mark full implementation Done on page-export evidence alone.
+**Current contained next action:** Reconcile outstanding acceptance evidence and residual handover owners against authorised records; complete or explicitly accept PVT exceptions before closure.
 
 **Four-week closure plan:** [Project closure plan (19 Nov–16 Dec)](../docs/deployment/project_closure_plan_2026-11-19.md). This covers PVT, retrospective, executive summary, recommendations, artefacts register, BAU transfer and acceptance.
 
@@ -45,3 +45,7 @@ Named candidates, raw transcript, detailed feedback and internal meeting notes a
 ## 7 December: final sprint coordination
 
 Source: 7 December Teams working-session transcript, operational summary only. Seven feedback items were reviewed on 4 December and next actions identified; completion and the additional survey response reconciliation are not established. Final working session proposed for 10 December, followed by an extended final session and retrospective on 11 December. Prepare the existing governance guide for review; complete the front-door templates and guide, assess readiness for a communications-team trial, confirm ownership and review cycles, and consolidate residual feedback actions and priorities. Broader hub design is excluded from current closure and may be considered next quarter. Target BLT closure playback on 14 December within the existing closure window ending 16 December. Acceptance gates remain open unless verified in organisational records. Calendar and Jira changes remain unverified.
+
+## 10 December — closure readiness
+
+Seven feedback actions, three completed and four remaining (user-reported; exact IDs and Jira evidence pending). Separate wish list from feedback. Governance guide now distinguishes BAU maintenance, planned EX improvements and CoMpanion guidance from metadata. Q3 main EX cycle proposed; reconcile prior twice-yearly wording and confirm owners. See [governance handover](../docs/deployment/governance_handover_2026-12-10.md) and [closure report](../docs/deployment/project_closure_report_2026-12-10.md). Target closure remains 16 December, subject to acceptance.
