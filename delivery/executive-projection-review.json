@@ -1,30 +1,30 @@
 {
-  "review_date": "2026-12-07",
+  "review_date": "2026-12-10",
   "files": {
     "delivery/next-steps.md": {
-      "blob_sha": "08788d00a025b97d2e94765c9a375405905e2a1c",
+      "blob_sha": "fd50374371a1c8ad710fbf1e3bb684fa1c51e548",
       "outcome": "updated",
-      "rationale": "Final sprint coordination and closure milestones"
+      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
     },
     "docs/project_overview.md": {
-      "blob_sha": "e576fabfc8f7a18bc77bf06cc11697a8b695fd3e",
+      "blob_sha": "88431d98260e01ee51c1b5c0922d251dc3a44a46",
       "outcome": "updated",
-      "rationale": "Final sprint and BLT playback"
+      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
     },
     "docs/discovery_executive.md": {
-      "blob_sha": "39472834d4ea823d2fd5091ff24cd69a427623d4",
-      "outcome": "no-impact",
-      "rationale": "No new discovery findings or verified survey counts; existing evidence and limitations remain accurate"
+      "blob_sha": "be6a82f5ac04bcf485e3f87128dc3e88ba38fc20",
+      "outcome": "updated",
+      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
     },
     "docs/experience_design_executive.md": {
-      "blob_sha": "c4c798411316705b395714b2ab8472c7676ceb91",
+      "blob_sha": "627a2a281872bb0454d71b8a5a2cd72335c40db5",
       "outcome": "updated",
-      "rationale": "Front-door trial readiness and hub scope"
+      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
     },
     "docs/scoping_playback.md": {
-      "blob_sha": "49415664294eef446de76cbbdde1c173026dccc4",
+      "blob_sha": "98f2ef57902a6fa693b515bc959319d1af1e5269",
       "outcome": "updated",
-      "rationale": "Feedback review and planned closure engagement"
+      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
     }
   }
 }
