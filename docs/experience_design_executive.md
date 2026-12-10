@@ -1,7 +1,7 @@
 # Experience and Content Design
 
 Status: Refreshed experience reported live; functional acceptance pending  
-Last updated: 7 December 2026
+Last updated: 10 December 2026
 
 ## Executive summary
 
@@ -39,7 +39,7 @@ Complete functional PVT, CoMpanion source and retrieval checks, feedback triage,
 
 ## Proposed ongoing experience governance
 
-Separate routine page maintenance through existing publishing workflows from twice-yearly evidence-led experience uplifts. Page owners should check employee relevance, consistency, duplication and complexity before changes. Leadership endorsement, named accountability and resourcing remain open. The reusable redesign guide and toolkit are proposed handover outputs.
+Separate routine page maintenance through existing publishing workflows from evidence-led EX improvements (main Q3 cycle proposed; earlier twice-yearly wording to reconcile). Page owners should check employee relevance, consistency, duplication and complexity before changes. Leadership endorsement, named accountability and resourcing remain open. The reusable redesign guide and toolkit are proposed handover outputs.
 
 ## Detailed records
 
@@ -55,3 +55,7 @@ Static exports and reported publication do not establish functional acceptance, 
 ## Final sprint handover readiness
 
 On 7 December the team planned to complete and review the reusable CX front-door templates and guide for a communications-team trial, and consolidate governance, ownership and review cycles for validation. Broader hub design is excluded from the current closure scope and may be reconsidered next quarter. Trial readiness and governance endorsement are not yet established.
+
+## 10 December governance refinement
+
+CoMpanion is an additional access pathway, not metadata management. The revised instruction guide uses answer-first behaviour, explicit seven-page scope and a maximum of two CX pages plus a useful direct resource. Deployment and testing remain unverified. Governance draft labels and page ownership require reconciliation with published titles and approved owners. See `docs/deployment/governance_handover_2026-12-10.md`.
