@@ -1,7 +1,7 @@
 # Experience and Content Design
 
 Status: Refreshed experience reported live; functional acceptance pending  
-Last updated: 10 December 2026
+Last updated: 14 December 2026
 
 ## Executive summary
 
@@ -59,3 +59,6 @@ On 7 December the team planned to complete and review the reusable CX front-door
 ## 10 December governance refinement
 
 CoMpanion is an additional access pathway, not metadata management. The revised instruction guide uses answer-first behaviour, explicit seven-page scope and a maximum of two CX pages plus a useful direct resource. Deployment and testing remain unverified. Governance draft labels and page ownership require reconciliation with published titles and approved owners. See `docs/deployment/governance_handover_2026-12-10.md`.
+
+## Design handover and reuse
+The 11 December retrospective reported two new CoMWeb templates and pride in the employee-first design and final product. CFT-3092 CX Destination 1.0 records the core experience; CFT-3093 Governance and Transition covers the operating model; CFT-3179 Scaling CX Intranet Approach covers sharing reusable design expertise and templates. Toolkit handover and formal acceptance remain to verify; adoption by other branches is not yet evidenced. Preserve the design principles and existing publishing guide; future improvements belong in BAU or planned EX work, with broader hub design separate. No additional design sprint is proposed.
