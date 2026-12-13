@@ -1,6 +1,6 @@
 # CX SharePoint Refresh — project closure report
 
-Prepared: 10 December 2026 | Target closure: 16 December 2026 | Status: Draft for team validation and BLT acceptance
+Prepared: 10 December 2026 | Updated: 14 December 2026 | Target closure: 16 December 2026 | Status: Delivery wrap-up prepared; formal acceptance pending
 
 ## Executive summary
 The project has moved CX information from fragmented, team-oriented navigation toward an employee-needs-led front door: employee need → authoritative guidance → useful next step. Seven pages were reported live on 18 November at 10:30am AEDT and 26 resources were reported uploaded. The recommended next phase is ongoing ownership, not further expansion of the project. Formal closure is conditional on verification or explicit acceptance of residual risks.
@@ -14,7 +14,7 @@ The project has moved CX information from fragmented, team-oriented navigation t
 | Employee feedback | Seven actionable items; three completed and four remaining (user-reported 10 December; item IDs and evidence not reconciled). Earlier six submissions generated seven actions; latest submission reconciliation remains open. |
 | CoMpanion | Revised answer-first guide prepared 10 December, explicit seven-page list, authoritative sources, maximum two CX pages and direct resource where useful. Administrator deployment and live tests not confirmed. |
 | Governance | Draft model and publishing SOP prepared; ownership, review cadence and endorsement pending. |
-| Reusable front-door toolkit | Completion and readiness for a communications-team trial to verify. |
+| Reusable front-door toolkit | Two new CoMWeb templates reported in the 11 December retrospective; guide/trial handover and adoption to verify. |
 | Resource curation PoC | Native dynamic filtering demonstrated on draft page; optional enhancement, not production approval. |
 
 ## Outcomes and measurement
@@ -45,7 +45,7 @@ Wish list is separate from feedback count; check overlap in Jira. Broader hub re
 - [ ] Legacy retirement status and safe transition plan.
 - [ ] Four remaining feedback items and wish list assigned/dispositioned in Jira.
 - [ ] Named page owners, coordinator and governance rhythm endorsed.
-- [ ] Retrospective completed and lessons/actions recorded (planned 11 December).
+- [x] Retrospective completed 11 December; team-level lessons recorded.
 - [ ] Clean T1 analytics and final artefact register, or agreed follow-up.
 - [ ] BLT playback (target 14 December), lead/sponsor acceptance and Jira reconciliation by target 16 December.
 
@@ -62,4 +62,15 @@ Wish list is separate from feedback count; check overlap in Jira. Broader hub re
 - [Feedback triage backlog](2026-11-23-feedback-triage-backlog.md)
 - [Go-live evidence](2026-11-18-go-live-page-export-pvt.md)
 
-This is a staging report, not signed acceptance. Jira, approved organisational records and live runtime remain authoritative. No retrospective outcomes, named assignments or sync are asserted.
+This is a staging report, not signed acceptance. Jira, approved organisational records and live runtime remain authoritative. Retrospective outcomes are recorded at team level; no new named assignments or sync are asserted.
+
+## 14 December closeout reconciliation
+Five sprints over approximately four months. Retrospective complete. See [retrospective summary](retrospective_2026-12-11.md). Three deliverables identified on the retrospective board:
+
+| Jira deliverable | Disposition for closure review |
+|---|---|
+| CFT-3092 CX Destination 1.0 | Reported live; verify residual release checks or obtain explicit exceptions. |
+| CFT-3093 Governance and Transition | Guidance prepared; confirm ownership, EX cadence and residual BAU handover. |
+| CFT-3179 Scaling CX Intranet Approach | Two templates reported; confirm toolkit handover and route wider adoption separately. |
+
+Close delivery coordination and retrospective preparation as activities; retain acceptance checks as a bounded handover gate, not a new project sprint. Four outstanding feedback actions remain last reported at 10 December; reconcile individually. BAU and EX candidates remain distinct. No additional retrospective action tracking or effort estimation is required. BLT playback targeted 14 December; no evidence of endorsement yet. Jira states require verification in Jira.
