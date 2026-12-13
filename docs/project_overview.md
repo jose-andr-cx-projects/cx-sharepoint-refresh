@@ -1,9 +1,9 @@
 # CX SharePoint Refresh
 
-Status: Post-go-live stabilisation and closure; acceptance pending  
+Status: Delivery wrap-up; formal acceptance pending  
 Sponsor: Tanya Wolkenberg | Project Lead: Dennis Sartorello | Project Manager: José Andrade  
 UX Lead: Mindy Nam | Implementation Lead: Brooke Crawford  
-Last updated: 10 December 2026
+Last updated: 14 December 2026
 
 ## Purpose and progress
 
@@ -15,18 +15,18 @@ Make CX information, tools and support easier for employees to find, trust and u
 | Resources | 26 files reported uploaded; full permissions, metadata and retrieval checks outstanding |
 | Engagement | 12 employee interviews; two BLT presentations; seven post-launch feedback submissions reported; original six generated seven proposed actions; three of seven actions completed and four remain (reported 10 December); exact IDs and latest response reconciliation pending |
 | Measurement | T0: 310 views and 45 summed page-level unique viewers, 12–18 November; mixed launch window, not distinct people or benefits evidence. Clean T1 pending. |
-| Closure | Target 16 December, subject to acceptance |
+| Closure | Retrospective completed 11 December; BLT playback targeted 14 December; closure target 16 December subject to acceptance |
 
 ## Current sprint objectives
 
-Final sprint working objectives; confirm dates and tickets in Jira.
+Final sprint wrap-up: no further delivery sprint proposed.
 
-| Objective | Expected outcome |
+| Objective | Closure position |
 |---|---|
-| Front-door toolkit | Complete templates and guide; assess readiness for communications-team trial. |
-| Governance | Consolidate ownership and review cycles for team and leadership validation. |
-| Feedback | Finalise actions and residual priorities; verify disposition in Jira. |
-| Closure | Retrospective and BLT playback; reconcile acceptance gates. |
+| Front-door toolkit | Two new CoMWeb templates reported; verify guide and handover readiness. |
+| Governance | Guidance prepared; confirm ownership, EX cadence and residual handover. |
+| Feedback | Three of seven actions reported complete on 10 December; four to reconcile and route. |
+| Closure | Retrospective complete; BLT playback and acceptance pending. |
 
 ## Post-implementation plan — 19 November–16 December
 
@@ -74,3 +74,14 @@ Working session proposed for 10 December: review front-door templates and guidan
 ## 10 December handover
 
 Governance guidance and draft closure report prepared. Separate BAU and EX backlog; CoMpanion guidance maintained independently of metadata, using existing governance. Confirm page owners, cadence, acceptance exceptions and residual priorities. See `docs/deployment/governance_handover_2026-12-10.md` and `docs/deployment/project_closure_report_2026-12-10.md`.
+
+## Final delivery and retrospective
+Five sprints over approximately four months, 12 employee interviews, seven refreshed pages and two new CoMWeb templates reported in the 11 December retrospective. The team valued collective achievement, cross-functional skills, employee-led design and learning. Future projects should clarify dependencies and capacity earlier, consult broadly and tailor collaboration to the audience.
+
+| Jira deliverable | Closure position |
+|---|---|
+| CFT-3092 CX Destination 1.0 | Reported live; reconcile outstanding release assurance. |
+| CFT-3093 Governance and Transition | Guidance prepared; confirm ownership and handover. |
+| CFT-3179 Scaling CX Intranet Approach | Two templates reported; confirm toolkit handover; wider adoption separate. |
+
+Close delivery coordination and retrospective activities; transfer residual BAU/EX items through existing governance. No Jira Done state or leadership endorsement is inferred. Closure report and retrospective summary are maintained in the controlled project records.
