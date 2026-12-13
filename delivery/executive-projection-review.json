@@ -1,30 +1,30 @@
 {
-  "review_date": "2026-12-10",
+  "review_date": "2026-12-14",
   "files": {
     "delivery/next-steps.md": {
-      "blob_sha": "fd50374371a1c8ad710fbf1e3bb684fa1c51e548",
+      "blob_sha": "0c1476511f1f65804028a57456194cce9216fdab",
       "outcome": "updated",
-      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
+      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
     },
     "docs/project_overview.md": {
-      "blob_sha": "88431d98260e01ee51c1b5c0922d251dc3a44a46",
+      "blob_sha": "27a3dca32c7c66372d692d97c72bf800a0f76cc4",
       "outcome": "updated",
-      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
+      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
     },
     "docs/discovery_executive.md": {
-      "blob_sha": "be6a82f5ac04bcf485e3f87128dc3e88ba38fc20",
+      "blob_sha": "df33519387797cad7246e3233a43ab24d7ecec48",
       "outcome": "updated",
-      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
+      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
     },
     "docs/experience_design_executive.md": {
-      "blob_sha": "627a2a281872bb0454d71b8a5a2cd72335c40db5",
+      "blob_sha": "d3400a294c92a5d0466a6e87023ecb024db6f7fe",
       "outcome": "updated",
-      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
+      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
     },
     "docs/scoping_playback.md": {
-      "blob_sha": "98f2ef57902a6fa693b515bc959319d1af1e5269",
+      "blob_sha": "dd96a8ad7a12235c67d6897878842df3e9aa7779",
       "outcome": "updated",
-      "rationale": "10 December feedback progress and/or governance and closure readiness; acceptance remains pending"
+      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
     }
   }
 }
