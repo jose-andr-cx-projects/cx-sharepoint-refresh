@@ -1,7 +1,7 @@
 # Discovery and Content Audit
 
 Status: Discovery outcomes consolidated; legacy inventory reconciliation outstanding  
-Last updated: 10 December 2026
+Last updated: 14 December 2026
 
 ## Executive summary
 
@@ -37,3 +37,6 @@ Full research findings, the 31-entry content register, evidence classifications,
 - `docs/deployment/2026-11-23-feedback-triage-backlog.md` — feedback and proposed actions.
 
 Research is directional: the 12 interviews were within CX, and broader employee validation and the complete legacy-to-new content map remain open.
+
+## Closeout learning
+The 11 December retrospective reinforced the value of employee-led design and early feedback. Broader consultation beyond CX and continued validation of employee usefulness are recommended for future EX improvements. Discovery activity is wrapped up; remaining legacy inventory, feedback reconciliation and outcome measurement are handover checks, not a new discovery sprint. No new employee research or quantified benefit is established by the retrospective.
