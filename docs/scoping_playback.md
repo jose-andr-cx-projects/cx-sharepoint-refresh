@@ -1,7 +1,7 @@
 # Stakeholder Playbacks
 
 Status: Working engagement summary; delivery evidence and planned activities distinguished  
-Last updated: 10 December 2026
+Last updated: 14 December 2026
 
 ## Executive summary
 
@@ -33,7 +33,7 @@ The working direction separates routine maintenance from twice-yearly experience
 
 ## Remaining engagement and closure
 
-The working change plan also identifies contact-centre huddles, a branch showcase, a second Director's email, a scavenger-hunt activity, a Viva post and content-owner cheat sheets as possible activities. Delivery is not confirmed in the available records. During closure, validate which were delivered, capture retrospective lessons, share the executive summary and recommendations, and obtain accountable acceptance and BAU ownership. Jira remains authoritative for delivery actions and status.
+The working change plan also identifies contact-centre huddles, a branch showcase, a second Director's email, a scavenger-hunt activity, a Viva post and content-owner cheat sheets as possible activities. Delivery is not confirmed in the available records. During closure, validate which were delivered, share the executive summary and recommendations, and obtain accountable acceptance and BAU ownership. Retrospective lessons were captured on 11 December. Jira remains authoritative for delivery actions and status.
 
 ## Evidence references
 
@@ -171,3 +171,8 @@ The team reported reviewing seven feedback items on 4 December and identifying n
 ## 10 December closure preparation
 
 Three of seven feedback actions completed and four remaining, reported by project manager; item-level evidence to reconcile. Governance handover and closure report prepared for validation, including proposed Q3 EX review (cadence not endorsed), CoMpanion guidance and residual backlog disposition. Retrospective and BLT acceptance remain planned, not completed.
+
+## Project retrospective, 11 December
+The team reflected on five sprints over approximately four months. Highs included collective pride in the final product, cross-functional collaboration, learning from colleagues, employee-led innovation, stakeholder visibility and reuse potential. Challenges included capacity, timeframes, platform constraints, partner dependencies and differing working rhythms. Takeaways: retain cross-functional teams and employee-led design; consult early and often within and beyond CX; balance whole-team, smaller and asynchronous collaboration; consider audience needs and cognitive load; clarify shared partner expectations early; continue learning from colleagues and validating employee usefulness. These are team-level reflections, not attributed statements or approved actions.
+
+Retrospective completed; no further retrospective activity required. BLT closure playback targeted 14 December, formal acceptance pending. Carry collective lessons into normal future project planning; do not create a separate workstream. Earlier planned engagement activities remain unverified unless independently evidenced.
