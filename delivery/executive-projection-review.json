@@ -2,34 +2,34 @@
   "review_date": "2026-12-14",
   "files": {
     "delivery/next-steps.md": {
-      "blob_sha": "0c1476511f1f65804028a57456194cce9216fdab",
+      "blob_sha": "c0dcfa046b95ea9e2f7d599a135135a0332a7747",
       "outcome": "updated",
-      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
+      "rationale": "14 December Jira export reconciliation and corrected delivery hierarchy"
     },
     "docs/project_overview.md": {
-      "blob_sha": "27a3dca32c7c66372d692d97c72bf800a0f76cc4",
+      "blob_sha": "9bc937281ef1586c9a6f52f5d503d282b21a04c4",
       "outcome": "updated",
-      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
+      "rationale": "14 December Jira export reconciliation and corrected delivery hierarchy"
     },
     "docs/discovery_executive.md": {
       "blob_sha": "df33519387797cad7246e3233a43ab24d7ecec48",
-      "outcome": "updated",
-      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
+      "outcome": "no-impact",
+      "rationale": "Reviewed Jira export; no material change required to this projection"
     },
     "docs/experience_design_executive.md": {
-      "blob_sha": "d3400a294c92a5d0466a6e87023ecb024db6f7fe",
+      "blob_sha": "82463b150a9a9068dab0a32ba9cd277023d41ae3",
       "outcome": "updated",
-      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
+      "rationale": "14 December Jira export reconciliation and corrected delivery hierarchy"
     },
     "docs/scoping_playback.md": {
       "blob_sha": "dd96a8ad7a12235c67d6897878842df3e9aa7779",
-      "outcome": "updated",
-      "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
+      "outcome": "no-impact",
+      "rationale": "Reviewed Jira export; no material change required to this projection"
     },
     "README.md": {
-      "blob_sha": "749ba25e23592e4ffd58478b9045db0898bf6700",
+      "blob_sha": "85fa3a1cd8b55b47ce5505489515e07bc81d78f2",
       "outcome": "updated",
-      "rationale": "14 December closeout status and feedback count discrepancy captured; aligned with delivery brief date"
+      "rationale": "14 December Jira export reconciliation and corrected delivery hierarchy"
     }
   }
 }
