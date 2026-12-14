@@ -25,6 +25,11 @@
       "blob_sha": "dd96a8ad7a12235c67d6897878842df3e9aa7779",
       "outcome": "updated",
       "rationale": "14 December retrospective and delivery closeout; distinguish reported outputs, residual handover and formal acceptance"
+    },
+    "README.md": {
+      "blob_sha": "749ba25e23592e4ffd58478b9045db0898bf6700",
+      "outcome": "updated",
+      "rationale": "14 December closeout status and feedback count discrepancy captured; aligned with delivery brief date"
     }
   }
 }
