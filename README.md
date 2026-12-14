@@ -2,7 +2,7 @@
 
 ## Current status — 14 December 2026
 
-**Phase: delivery wrap-up; formal closure acceptance pending.** Five sprints over approximately four months; 12 employee discovery interviews; seven refreshed pages reported live on 18 November at 10:30 AEDT; 26 resources reported uploaded; two new CoMWeb templates reported. Retrospective completed 11 December. BLT closure playback targeted 14 December, with formal closure targeted 16 December subject to acceptance. No further delivery sprint proposed.
+**Phase: delivery wrap-up; formal closure acceptance pending.** Five sprints over approximately four months; 12 employee discovery interviews; seven refreshed pages reported live on 18 November at 10:30 AEDT; 26 resources reported uploaded; two new CoMWeb templates reported. Retrospective completed 11 December. BLT closure playback targeted 14 December, with formal closure targeted 16 December subject to acceptance. No further delivery sprint proposed. The 14 December Jira export confirms the initiative and all 70 exported work items (including five deliverables) are Done; formal acceptance remains separate.
 
 The 14 December presentation shows seven feedback suggestions: two live, three agreed to do, one deferred and one for broader discussion. This differs from the earlier 10 December report of three completed actions; reconcile counts and item identities in the feedback log before formal acceptance.
 
