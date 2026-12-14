@@ -1,16 +1,18 @@
 # CX SharePoint Refresh
 
-## Current status — 27 November 2026
+## Current status — 14 December 2026
 
-**Phase: post-go-live stabilisation and closure.** Seven refreshed pages reported live on 18 November at 10:30 AEDT; seven static exports inspected. A 26-file upload was reported. Functional acceptance remains open. Six feedback submissions yielded seven proposed actions; effort review is prepared for team calibration. Proposed closure: 16 December, subject to acceptance.
+**Phase: delivery wrap-up; formal closure acceptance pending.** Five sprints over approximately four months; 12 employee discovery interviews; seven refreshed pages reported live on 18 November at 10:30 AEDT; 26 resources reported uploaded; two new CoMWeb templates reported. Retrospective completed 11 December. BLT closure playback targeted 14 December, with formal closure targeted 16 December subject to acceptance. No further delivery sprint proposed.
+
+The 14 December presentation shows seven feedback suggestions: two live, three agreed to do, one deferred and one for broader discussion. This differs from the earlier 10 December report of three completed actions; reconcile counts and item identities in the feedback log before formal acceptance.
 
 - [Current next steps](delivery/next-steps.md)
+- [Closure report](docs/deployment/project_closure_report_2026-12-10.md)
+- [Retrospective summary](docs/deployment/retrospective_2026-12-11.md)
+- [Governance handover](docs/deployment/governance_handover_2026-12-10.md)
 - [Closure plan and handover gates](docs/deployment/project_closure_plan_2026-11-19.md)
-- [Page PVT and analytics](docs/deployment/2026-11-18-go-live-page-export-pvt.md)
-- [Library PVT evidence](docs/deployment/document_metadata_validation.md)
 - [Feedback backlog](docs/deployment/2026-11-23-feedback-triage-backlog.md)
-- [Effort review](docs/deployment/effort_by_deliverable_working_review_2026-11-23.md)
-- [Intent-led resource curation prototype — 26–27 November](docs/prototypes/2026-11-26-intent-led-resource-curation-poc.md) — native dynamic filtering demonstrated on a draft page; optional enhancement, not a closure dependency.
+
 
 ## Bitbucket-native project navigation (2026-10-26)
 
