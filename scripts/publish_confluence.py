@@ -111,7 +111,12 @@ def check_projection_review():
             print(f'Projection reviewed: {path}; date={date.group(1) if date else "missing"}; outcome={entry["outcome"]}')
     readme = Path('README.md').read_text(encoding='utf-8')
     brief = Path('delivery/next-steps.md').read_text(encoding='utf-8')
-    readme_dates = re.findall(r'(?m)^## Current status — (.+) (snapshot integrity; semantic review remains human).')
+    readme_dates = re.findall(r'(?m)^## Current status — (.+)$', readme)
+    brief_dates = re.findall(r'(?m)^\*\*As at:\*\* (.+?)[ \t]*$', brief)
+    if len(readme_dates) != 1 or len(brief_dates) != 1 or readme_dates[0].strip() != brief_dates[0].strip():
+        raise RuntimeError('README current status date must match delivery brief As at date')
+    print('README status date matches delivery brief:', readme_dates[0])
+    print('Executive projection alignment review passed (snapshot integrity; semantic review remains human).')
 
 
 check_projection_review()
