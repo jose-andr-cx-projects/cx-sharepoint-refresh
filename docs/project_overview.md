@@ -42,7 +42,7 @@ Final sprint wrap-up: no further delivery sprint proposed.
 - Verify employee access, links, accessibility and CoMpanion retrieval, or record accepted exceptions.
 - Complete T1 and feedback evaluation, retrospective, executive summary, recommendations and artefact register.
 - Agree BAU ownership, publishing review cadence, legacy retirement and residual backlog disposition.
-- Reconcile Jira and record lead/sponsor acceptance.
+- Jira delivery reconciliation completed against 14 December export; record lead/sponsor acceptance.
 
 ## 4 December closure direction
 
@@ -65,7 +65,7 @@ Detailed source paths:
 - `docs/deployment/2026-11-23-feedback-triage-backlog.md`, `docs/deployment/effort_by_deliverable_working_review_2026-11-23.md`
 - `docs/prototypes/2026-11-26-intent-led-resource-curation-poc.md`
 
-Formal production acceptance and Jira status are not established by this summary.
+Jira delivery status is evidenced by the supplied 14 December export; formal production acceptance remains separate.
 
 ## 7 December final sprint coordination
 
@@ -78,10 +78,20 @@ Governance guidance and draft closure report prepared. Separate BAU and EX backl
 ## Final delivery and retrospective
 Five sprints over approximately four months, 12 employee interviews, seven refreshed pages and two new CoMWeb templates reported in the 11 December retrospective. The team valued collective achievement, cross-functional skills, employee-led design and learning. Future projects should clarify dependencies and capacity earlier, consult broadly and tailor collaboration to the audience.
 
-| Jira deliverable | Closure position |
-|---|---|
-| CFT-3092 CX Destination 1.0 | Reported live; reconcile outstanding release assurance. |
-| CFT-3093 Governance and Transition | Guidance prepared; confirm ownership and handover. |
-| CFT-3179 Scaling CX Intranet Approach | Two templates reported; confirm toolkit handover; wider adoption separate. |
+## Jira delivery register
 
-Close delivery coordination and retrospective activities; transfer residual BAU/EX items through existing governance. No Jira Done state or leadership endorsement is inferred. Closure report and retrospective summary are maintained in the controlled project records.
+Source: project Jira CSV supplied 14 December 2026; latest recorded update 1:39 pm. All 70 unique exported work items have status Done: 1 initiative, 5 deliverables, 12 epics, 51 stories and 1 sub-task.
+
+Parent initiative: [CFT-2973](https://jira-cityofmelbourne.atlassian.net/browse/CFT-2973) — CX Sharepoint Refresh — Done.
+
+| Jira reference | Deliverable | Delivery coverage | Status |
+|---|---|---|---|
+| [CFT-2974](https://jira-cityofmelbourne.atlassian.net/browse/CFT-2974) | CX SharePoint Refresh - Scoping | Current experience, needs and delivery foundations | Done |
+| [CFT-3091](https://jira-cityofmelbourne.atlassian.net/browse/CFT-3091) | CX Experience Definition | Content foundations, CX offering and experience design | Done |
+| [CFT-3092](https://jira-cityofmelbourne.atlassian.net/browse/CFT-3092) | CX Destination 1.0 | Build and publish, stakeholder playbacks, CoMpanion enablement | Done |
+| [CFT-3093](https://jira-cityofmelbourne.atlassian.net/browse/CFT-3093) | Governance and Transition | Publishing governance, launch and transition | Done |
+| [CFT-3176](https://jira-cityofmelbourne.atlassian.net/browse/CFT-3176) | Scaling CX Intranet Approach Organisationaly | Design lessons, best-practice examples and reusable templates | Done |
+
+The export corrects the retrospective shorthand: CFT-3176 is the scaling deliverable; CFT-3177 is its epic and CFT-3179 is the story Share content and UX best-practice examples. Jira Done status establishes recorded delivery closure, not independent verification of operational acceptance, individual tests or benefits. Residual BAU and EX opportunities remain in handover governance. No Jira transitions performed.
+
+Closure report and retrospective summary remain in the controlled project records.
